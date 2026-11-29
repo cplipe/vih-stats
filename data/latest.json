@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:00:22Z",
+  "updated_at": "2026-11-29T02:15:16Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -22,7 +22,7 @@
     "current_kills": 10,
     "current_deaths": 22,
     "current_kdr": 0.45,
-    "current_playtime_seconds": 18862,
+    "current_playtime_seconds": 19876,
     "current_longest_kill": 30.2
   },
   "servers": [
@@ -30,7 +30,7 @@
       "server_id": "lunax5",
       "server_name": "Luna x5",
       "playtime_seconds": 12310,
-      "playtime_share": 65.3,
+      "playtime_share": 61.9,
       "kills": 10,
       "active_members": 4,
       "last_seen": "2026-11-28T01:15:34.018Z"
@@ -39,7 +39,7 @@
       "server_id": "estrella",
       "server_name": "Estrella x2",
       "playtime_seconds": 4884,
-      "playtime_share": 25.9,
+      "playtime_share": 24.6,
       "kills": 0,
       "active_members": 1,
       "last_seen": "2026-11-27T22:07:30.281Z"
@@ -47,17 +47,17 @@
     {
       "server_id": "sudamerica",
       "server_name": "Sudamerica",
-      "playtime_seconds": 894,
-      "playtime_share": 4.7,
+      "playtime_seconds": 1908,
+      "playtime_share": 9.6,
       "kills": 0,
       "active_members": 1,
-      "last_seen": "2026-11-29T01:58:25.255Z"
+      "last_seen": "2026-11-29T02:14:25.251Z"
     },
     {
       "server_id": "lunavanilla",
       "server_name": "Luna Vanilla",
       "playtime_seconds": 774,
-      "playtime_share": 4.1,
+      "playtime_share": 3.9,
       "kills": 0,
       "active_members": 2,
       "last_seen": "2026-11-27T22:27:40.189Z"
@@ -135,7 +135,7 @@
       "current_kills": 5,
       "current_deaths": 4,
       "current_kdr": 1.25,
-      "current_playtime_seconds": 10001,
+      "current_playtime_seconds": 11015,
       "elo": 1094,
       "elo_games": 2576,
       "gather_wood": 1205176,
@@ -144,8 +144,8 @@
       "gather_sulfur": 362356,
       "gather_hqm": 3424,
       "gather_total": 3706852,
-      "farming_hemp": 40610,
-      "farming_total": 41573,
+      "farming_hemp": 40640,
+      "farming_total": 41603,
       "berries_total": 407
     },
     {
@@ -541,5 +541,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-11-29T02:00:22Z"
+  "checked_at": "2026-11-29T02:15:16Z"
 }

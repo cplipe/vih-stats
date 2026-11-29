@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T17:00:23Z",
+  "updated_at": "2026-11-29T01:45:16Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -22,7 +22,7 @@
     "current_kills": 10,
     "current_deaths": 22,
     "current_kdr": 0.45,
-    "current_playtime_seconds": 17968,
+    "current_playtime_seconds": 18028,
     "current_longest_kill": 30.2
   },
   "servers": [
@@ -30,7 +30,7 @@
       "server_id": "lunax5",
       "server_name": "Luna x5",
       "playtime_seconds": 12310,
-      "playtime_share": 68.5,
+      "playtime_share": 68.3,
       "kills": 10,
       "active_members": 4,
       "last_seen": "2026-11-28T01:15:34.018Z"
@@ -39,7 +39,7 @@
       "server_id": "estrella",
       "server_name": "Estrella x2",
       "playtime_seconds": 4884,
-      "playtime_share": 27.2,
+      "playtime_share": 27.1,
       "kills": 0,
       "active_members": 1,
       "last_seen": "2026-11-27T22:07:30.281Z"
@@ -52,6 +52,15 @@
       "kills": 0,
       "active_members": 2,
       "last_seen": "2026-11-27T22:27:40.189Z"
+    },
+    {
+      "server_id": "sudamerica",
+      "server_name": "Sudamerica",
+      "playtime_seconds": 60,
+      "playtime_share": 0.3,
+      "kills": 0,
+      "active_members": 1,
+      "last_seen": "2026-11-29T01:44:25.255Z"
     }
   ],
   "members": [
@@ -126,17 +135,17 @@
       "current_kills": 5,
       "current_deaths": 4,
       "current_kdr": 1.25,
-      "current_playtime_seconds": 9107,
+      "current_playtime_seconds": 9167,
       "elo": 1094,
       "elo_games": 2576,
-      "gather_wood": 1204376,
+      "gather_wood": 1205176,
       "gather_stone": 1245508,
       "gather_metal": 890388,
       "gather_sulfur": 362356,
       "gather_hqm": 3424,
-      "gather_total": 3706052,
-      "farming_hemp": 40120,
-      "farming_total": 41080,
+      "gather_total": 3706852,
+      "farming_hemp": 40160,
+      "farming_total": 41120,
       "berries_total": 407
     },
     {
@@ -532,5 +541,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-11-29T01:30:27Z"
+  "checked_at": "2026-11-29T01:45:16Z"
 }

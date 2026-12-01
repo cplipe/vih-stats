@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:30:27Z",
+  "updated_at": "2026-12-01T22:00:25Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -12,7 +12,7 @@
     "member_count": 17,
     "active_members": 17,
     "kills": 16457,
-    "deaths": 23915,
+    "deaths": 23916,
     "kdr": 0.69,
     "headshots": 5434,
     "playtime_seconds": 27883830,
@@ -71,7 +71,7 @@
       "profile": "https://steamcommunity.com/id/Don_Tulio/",
       "joined_at": "2026-10-14T01:19:54.674Z",
       "kills": 1801,
-      "deaths": 2738,
+      "deaths": 2739,
       "kdr": 0.66,
       "headshots": 564,
       "playtime_seconds": 2778456,
@@ -541,5 +541,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-01T21:45:18Z"
+  "checked_at": "2026-12-01T22:00:25Z"
 }

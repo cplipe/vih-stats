@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:00:25Z",
+  "updated_at": "2026-12-01T20:30:20Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -17,11 +17,11 @@
     "headshots": 5434,
     "playtime_seconds": 27883830,
     "longest_kill": 296.9,
-    "avg_elo": 1127,
+    "avg_elo": 1125,
     "peak_elo": 1430,
     "current_kills": 22,
-    "current_deaths": 14,
-    "current_kdr": 1.57,
+    "current_deaths": 16,
+    "current_kdr": 1.38,
     "current_playtime_seconds": 23225,
     "current_longest_kill": 74.3
   },
@@ -77,11 +77,11 @@
       "playtime_seconds": 2778456,
       "longest_kill": 258,
       "current_kills": 11,
-      "current_deaths": 8,
-      "current_kdr": 1.38,
+      "current_deaths": 9,
+      "current_kdr": 1.22,
       "current_playtime_seconds": 7259,
-      "elo": 1040,
-      "elo_games": 2167,
+      "elo": 1022,
+      "elo_games": 2168,
       "gather_wood": 1923114,
       "gather_stone": 688324,
       "gather_metal": 498589,
@@ -133,11 +133,11 @@
       "playtime_seconds": 3150394,
       "longest_kill": 296.9,
       "current_kills": 11,
-      "current_deaths": 6,
-      "current_kdr": 1.83,
+      "current_deaths": 7,
+      "current_kdr": 1.57,
       "current_playtime_seconds": 15966,
-      "elo": 1137,
-      "elo_games": 2593,
+      "elo": 1126,
+      "elo_games": 2594,
       "gather_wood": 1205176,
       "gather_stone": 1245508,
       "gather_metal": 890388,
@@ -541,5 +541,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-01T20:15:19Z"
+  "checked_at": "2026-12-01T20:30:20Z"
 }

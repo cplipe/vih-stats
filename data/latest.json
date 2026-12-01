@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:30:23Z",
+  "updated_at": "2026-12-01T18:45:17Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -14,32 +14,32 @@
     "kills": 16439,
     "deaths": 23904,
     "kdr": 0.69,
-    "headshots": 5425,
-    "playtime_seconds": 27871753,
+    "headshots": 5426,
+    "playtime_seconds": 27872527,
     "longest_kill": 296.9,
-    "avg_elo": 1123,
+    "avg_elo": 1124,
     "peak_elo": 1430,
-    "current_kills": 13,
+    "current_kills": 14,
     "current_deaths": 11,
-    "current_kdr": 1.18,
-    "current_playtime_seconds": 16800,
+    "current_kdr": 1.27,
+    "current_playtime_seconds": 18348,
     "current_longest_kill": 32.1
   },
   "servers": [
     {
       "server_id": "solonoobx2",
       "server_name": "Noob x2",
-      "playtime_seconds": 8329,
-      "playtime_share": 49.6,
-      "kills": 12,
+      "playtime_seconds": 9877,
+      "playtime_share": 53.8,
+      "kills": 13,
       "active_members": 2,
-      "last_seen": "2026-12-01T18:29:54.573Z"
+      "last_seen": "2026-12-01T18:44:54.422Z"
     },
     {
       "server_id": "sudamerica",
       "server_name": "Sudamerica",
       "playtime_seconds": 6084,
-      "playtime_share": 36.2,
+      "playtime_share": 33.2,
       "kills": 1,
       "active_members": 1,
       "last_seen": "2026-11-29T03:23:25.247Z"
@@ -48,7 +48,7 @@
       "server_id": "estrella",
       "server_name": "Estrella x2",
       "playtime_seconds": 2327,
-      "playtime_share": 13.9,
+      "playtime_share": 12.7,
       "kills": 0,
       "active_members": 1,
       "last_seen": "2026-12-01T17:11:38.371Z"
@@ -57,7 +57,7 @@
       "server_id": "solonoob",
       "server_name": "SoloNoob",
       "playtime_seconds": 60,
-      "playtime_share": 0.4,
+      "playtime_share": 0.3,
       "kills": 0,
       "active_members": 1,
       "last_seen": "2026-12-01T17:18:35.653Z"
@@ -73,15 +73,15 @@
       "kills": 1792,
       "deaths": 2732,
       "kdr": 0.66,
-      "headshots": 560,
+      "headshots": 561,
       "playtime_seconds": 2772507,
       "longest_kill": 258,
-      "current_kills": 7,
+      "current_kills": 8,
       "current_deaths": 6,
-      "current_kdr": 1.17,
-      "current_playtime_seconds": 4046,
-      "elo": 1027,
-      "elo_games": 2161,
+      "current_kdr": 1.33,
+      "current_playtime_seconds": 4820,
+      "elo": 1048,
+      "elo_games": 2162,
       "gather_wood": 1923114,
       "gather_stone": 688324,
       "gather_metal": 498589,
@@ -130,12 +130,12 @@
       "deaths": 2980,
       "kdr": 0.67,
       "headshots": 565,
-      "playtime_seconds": 3144266,
+      "playtime_seconds": 3145040,
       "longest_kill": 296.9,
       "current_kills": 6,
       "current_deaths": 5,
       "current_kdr": 1.2,
-      "current_playtime_seconds": 12754,
+      "current_playtime_seconds": 13528,
       "elo": 1085,
       "elo_games": 2587,
       "gather_wood": 1205176,
@@ -541,5 +541,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-01T18:30:23Z"
+  "checked_at": "2026-12-01T18:45:17Z"
 }

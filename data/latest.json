@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:00:31Z",
+  "updated_at": "2026-12-02T04:15:16Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -17,12 +17,12 @@
     "headshots": 5435,
     "playtime_seconds": 27893846,
     "longest_kill": 296.9,
-    "avg_elo": 1126,
+    "avg_elo": 1124,
     "peak_elo": 1430,
     "current_kills": 25,
-    "current_deaths": 18,
-    "current_kdr": 1.39,
-    "current_playtime_seconds": 33779,
+    "current_deaths": 19,
+    "current_kdr": 1.32,
+    "current_playtime_seconds": 34793,
     "current_longest_kill": 74.3
   },
   "servers": [
@@ -30,7 +30,7 @@
       "server_id": "solonoobx2",
       "server_name": "Noob x2",
       "playtime_seconds": 14754,
-      "playtime_share": 43.7,
+      "playtime_share": 42.4,
       "kills": 21,
       "active_members": 2,
       "last_seen": "2026-12-02T00:38:54.729Z"
@@ -38,17 +38,17 @@
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 12881,
-      "playtime_share": 38.1,
+      "playtime_seconds": 13895,
+      "playtime_share": 39.9,
       "kills": 3,
       "active_members": 1,
-      "last_seen": "2026-12-02T03:59:37.706Z"
+      "last_seen": "2026-12-02T04:14:37.929Z"
     },
     {
       "server_id": "sudamerica",
       "server_name": "Sudamerica",
       "playtime_seconds": 6084,
-      "playtime_share": 18,
+      "playtime_share": 17.5,
       "kills": 1,
       "active_members": 1,
       "last_seen": "2026-11-29T03:23:25.247Z"
@@ -133,11 +133,11 @@
       "playtime_seconds": 3160410,
       "longest_kill": 296.9,
       "current_kills": 14,
-      "current_deaths": 9,
-      "current_kdr": 1.56,
-      "current_playtime_seconds": 26520,
-      "elo": 1138,
-      "elo_games": 2598,
+      "current_deaths": 10,
+      "current_kdr": 1.4,
+      "current_playtime_seconds": 27534,
+      "elo": 1110,
+      "elo_games": 2599,
       "gather_wood": 1205176,
       "gather_stone": 1245508,
       "gather_metal": 890388,
@@ -541,5 +541,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-02T04:00:31Z"
+  "checked_at": "2026-12-02T04:15:16Z"
 }

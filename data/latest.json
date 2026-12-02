@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:00:25Z",
+  "updated_at": "2026-12-02T11:30:20Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -17,7 +17,7 @@
     "headshots": 5435,
     "playtime_seconds": 27901483,
     "longest_kill": 296.9,
-    "avg_elo": 1124,
+    "avg_elo": 1123,
     "peak_elo": 1430,
     "current_kills": 25,
     "current_deaths": 19,
@@ -108,7 +108,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1162,
+      "elo": 1159,
       "elo_games": 1840,
       "gather_wood": 1169718,
       "gather_stone": 802586,
@@ -332,7 +332,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1125,
+      "elo": 1122,
       "elo_games": 379,
       "gather_wood": 492873,
       "gather_stone": 253407,
@@ -360,7 +360,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1257,
+      "elo": 1251,
       "elo_games": 894,
       "gather_wood": 1110537,
       "gather_stone": 731655,
@@ -541,5 +541,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-02T11:15:25Z"
+  "checked_at": "2026-12-02T11:30:20Z"
 }

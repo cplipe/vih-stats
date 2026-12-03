@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:30:21Z",
+  "updated_at": "2026-12-03T22:45:17Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -22,18 +22,18 @@
     "current_kills": 7,
     "current_deaths": 6,
     "current_kdr": 1.17,
-    "current_playtime_seconds": 20169,
+    "current_playtime_seconds": 20525,
     "current_longest_kill": 22.7
   },
   "servers": [
     {
       "server_id": "vainillaquad",
       "server_name": "Vainilla Quad",
-      "playtime_seconds": 20169,
+      "playtime_seconds": 20525,
       "playtime_share": 100,
       "kills": 7,
       "active_members": 3,
-      "last_seen": "2026-12-03T22:29:57.133Z"
+      "last_seen": "2026-12-03T22:32:57.135Z"
     }
   ],
   "members": [
@@ -276,7 +276,7 @@
       "current_kills": 2,
       "current_deaths": 3,
       "current_kdr": 0.67,
-      "current_playtime_seconds": 8212,
+      "current_playtime_seconds": 8568,
       "elo": 972,
       "elo_games": 2198,
       "gather_wood": 775004,
@@ -514,5 +514,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-03T22:30:21Z"
+  "checked_at": "2026-12-03T22:45:17Z"
 }

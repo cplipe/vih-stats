@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:00:24Z",
+  "updated_at": "2026-12-03T14:30:23Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -33,7 +33,7 @@
       "playtime_share": 69.7,
       "kills": 5,
       "active_members": 1,
-      "last_seen": "2026-12-03T04:53:43.771Z"
+      "last_seen": "2026-12-03T14:28:43.439Z"
     },
     {
       "server_id": "solonoobx2",
@@ -541,5 +541,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-03T14:15:16Z"
+  "checked_at": "2026-12-03T14:30:23Z"
 }

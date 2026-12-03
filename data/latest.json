@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:00:24Z",
+  "updated_at": "2026-12-03T22:15:17Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -19,21 +19,21 @@
     "longest_kill": 296.9,
     "avg_elo": 1128,
     "peak_elo": 1430,
-    "current_kills": 6,
+    "current_kills": 7,
     "current_deaths": 6,
-    "current_kdr": 1,
-    "current_playtime_seconds": 18084,
+    "current_kdr": 1.17,
+    "current_playtime_seconds": 19277,
     "current_longest_kill": 22.7
   },
   "servers": [
     {
       "server_id": "vainillaquad",
       "server_name": "Vainilla Quad",
-      "playtime_seconds": 18084,
+      "playtime_seconds": 19277,
       "playtime_share": 100,
-      "kills": 6,
+      "kills": 7,
       "active_members": 3,
-      "last_seen": "2026-12-03T21:59:57.379Z"
+      "last_seen": "2026-12-03T22:15:14.735Z"
     }
   ],
   "members": [
@@ -108,7 +108,7 @@
       "current_kills": 5,
       "current_deaths": 1,
       "current_kdr": 5,
-      "current_playtime_seconds": 9636,
+      "current_playtime_seconds": 9875,
       "elo": 1165,
       "elo_games": 2609,
       "gather_wood": 1205176,
@@ -273,12 +273,12 @@
       "headshots": 393,
       "playtime_seconds": 3138765,
       "longest_kill": 296.9,
-      "current_kills": 1,
+      "current_kills": 2,
       "current_deaths": 3,
-      "current_kdr": 0.33,
-      "current_playtime_seconds": 6366,
-      "elo": 961,
-      "elo_games": 2197,
+      "current_kdr": 0.67,
+      "current_playtime_seconds": 7320,
+      "elo": 972,
+      "elo_games": 2198,
       "gather_wood": 775004,
       "gather_stone": 1003286,
       "gather_metal": 619210,
@@ -514,5 +514,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-03T22:00:24Z"
+  "checked_at": "2026-12-03T22:15:17Z"
 }

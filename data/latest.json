@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:30:22Z",
+  "updated_at": "2026-12-04T03:45:21Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -11,35 +11,35 @@
   "stats": {
     "member_count": 17,
     "active_members": 17,
-    "kills": 16472,
+    "kills": 16475,
     "deaths": 23932,
     "kdr": 0.69,
-    "headshots": 5438,
-    "playtime_seconds": 27959207,
+    "headshots": 5439,
+    "playtime_seconds": 27963493,
     "longest_kill": 296.9,
     "avg_elo": 1129,
     "peak_elo": 1430,
     "current_kills": 11,
     "current_deaths": 9,
     "current_kdr": 1.22,
-    "current_playtime_seconds": 40054,
+    "current_playtime_seconds": 41840,
     "current_longest_kill": 24.7
   },
   "servers": [
     {
       "server_id": "vainillaquad",
       "server_name": "Vainilla Quad",
-      "playtime_seconds": 35824,
-      "playtime_share": 89.4,
+      "playtime_seconds": 37610,
+      "playtime_share": 89.9,
       "kills": 11,
       "active_members": 4,
-      "last_seen": "2026-12-04T03:29:57.121Z"
+      "last_seen": "2026-12-04T03:43:57.122Z"
     },
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
       "playtime_seconds": 4230,
-      "playtime_share": 10.6,
+      "playtime_share": 10.1,
       "kills": 0,
       "active_members": 1,
       "last_seen": "2026-12-04T02:25:57.251Z"
@@ -108,16 +108,16 @@
       "avatar": "https://avatars.steamstatic.com/0d678aed5076f20123251d291640846b4785bcad_full.jpg",
       "profile": "https://steamcommunity.com/profiles/76561198101067468/",
       "joined_at": "2026-10-14T01:24:30.791Z",
-      "kills": 2021,
+      "kills": 2024,
       "deaths": 2998,
-      "kdr": 0.67,
-      "headshots": 574,
-      "playtime_seconds": 3214583,
+      "kdr": 0.68,
+      "headshots": 575,
+      "playtime_seconds": 3218869,
       "longest_kill": 296.9,
       "current_kills": 9,
       "current_deaths": 2,
       "current_kdr": 4.5,
-      "current_playtime_seconds": 18863,
+      "current_playtime_seconds": 19756,
       "elo": 1184,
       "elo_games": 2614,
       "gather_wood": 1205176,
@@ -397,7 +397,7 @@
       "current_kills": 0,
       "current_deaths": 2,
       "current_kdr": 0,
-      "current_playtime_seconds": 7862,
+      "current_playtime_seconds": 8755,
       "elo": 1000,
       "elo_games": 2271,
       "gather_wood": 855683,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-04T03:30:22Z"
+  "checked_at": "2026-12-04T03:45:21Z"
 }

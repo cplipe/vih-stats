@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:45:15Z",
+  "updated_at": "2026-12-04T03:00:26Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -20,26 +20,26 @@
     "avg_elo": 1128,
     "peak_elo": 1430,
     "current_kills": 8,
-    "current_deaths": 8,
-    "current_kdr": 1,
-    "current_playtime_seconds": 32315,
+    "current_deaths": 9,
+    "current_kdr": 0.89,
+    "current_playtime_seconds": 34994,
     "current_longest_kill": 24.7
   },
   "servers": [
     {
       "server_id": "vainillaquad",
       "server_name": "Vainilla Quad",
-      "playtime_seconds": 28085,
-      "playtime_share": 86.9,
+      "playtime_seconds": 30764,
+      "playtime_share": 87.9,
       "kills": 8,
       "active_members": 4,
-      "last_seen": "2026-12-04T02:44:57.120Z"
+      "last_seen": "2026-12-04T02:59:56.949Z"
     },
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
       "playtime_seconds": 4230,
-      "playtime_share": 13.1,
+      "playtime_share": 12.1,
       "kills": 0,
       "active_members": 1,
       "last_seen": "2026-12-04T02:25:57.251Z"
@@ -117,7 +117,7 @@
       "current_kills": 6,
       "current_deaths": 2,
       "current_kdr": 3,
-      "current_playtime_seconds": 16184,
+      "current_playtime_seconds": 17077,
       "elo": 1155,
       "elo_games": 2611,
       "gather_wood": 1205176,
@@ -285,7 +285,7 @@
       "current_kills": 2,
       "current_deaths": 3,
       "current_kdr": 0.67,
-      "current_playtime_seconds": 8866,
+      "current_playtime_seconds": 9759,
       "elo": 972,
       "elo_games": 2198,
       "gather_wood": 775004,
@@ -395,9 +395,9 @@
       "playtime_seconds": 2545774,
       "longest_kill": 231.9,
       "current_kills": 0,
-      "current_deaths": 1,
+      "current_deaths": 2,
       "current_kdr": 0,
-      "current_playtime_seconds": 5183,
+      "current_playtime_seconds": 6076,
       "elo": 1000,
       "elo_games": 2271,
       "gather_wood": 855683,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-04T02:45:15Z"
+  "checked_at": "2026-12-04T03:00:26Z"
 }

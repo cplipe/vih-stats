@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:00:23Z",
+  "updated_at": "2026-12-05T23:45:16Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -17,8 +17,8 @@
     "headshots": 5440,
     "playtime_seconds": 27972008,
     "longest_kill": 296.9,
-    "avg_elo": 1125,
-    "peak_elo": 1430,
+    "avg_elo": 1123,
+    "peak_elo": 1422,
     "current_kills": 0,
     "current_deaths": 1,
     "current_kdr": 0,
@@ -137,7 +137,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1430,
+      "elo": 1422,
       "elo_games": 920,
       "gather_wood": 294880,
       "gather_stone": 224458,
@@ -165,7 +165,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1126,
+      "elo": 1124,
       "elo_games": 1239,
       "gather_wood": 84544,
       "gather_stone": 108506,
@@ -193,7 +193,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1127,
+      "elo": 1124,
       "elo_games": 391,
       "gather_wood": 209804,
       "gather_stone": 141063,
@@ -221,7 +221,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1136,
+      "elo": 1133,
       "elo_games": 817,
       "gather_wood": 753947,
       "gather_stone": 818076,
@@ -361,7 +361,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1373,
+      "elo": 1365,
       "elo_games": 834,
       "gather_wood": 225821,
       "gather_stone": 455131,
@@ -445,7 +445,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1271,
+      "elo": 1265,
       "elo_games": 1030,
       "gather_wood": 107501,
       "gather_stone": 50831,
@@ -501,7 +501,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1168,
+      "elo": 1165,
       "elo_games": 1205,
       "gather_wood": 682915,
       "gather_stone": 227348,
@@ -514,5 +514,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-05T23:30:20Z"
+  "checked_at": "2026-12-05T23:45:16Z"
 }

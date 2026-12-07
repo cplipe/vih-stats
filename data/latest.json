@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:30:21Z",
+  "updated_at": "2026-12-07T20:45:25Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -22,24 +22,24 @@
     "current_kills": 1,
     "current_deaths": 0,
     "current_kdr": 1,
-    "current_playtime_seconds": 2444,
+    "current_playtime_seconds": 4883,
     "current_longest_kill": 10.3
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 2265,
-      "playtime_share": 92.7,
+      "playtime_seconds": 4704,
+      "playtime_share": 96.3,
       "kills": 1,
-      "active_members": 2,
-      "last_seen": "2026-12-07T20:29:51.496Z"
+      "active_members": 3,
+      "last_seen": "2026-12-07T20:43:51.471Z"
     },
     {
       "server_id": "vainillaquad",
       "server_name": "Vainilla Quad",
       "playtime_seconds": 179,
-      "playtime_share": 7.3,
+      "playtime_share": 3.7,
       "kills": 0,
       "active_members": 1,
       "last_seen": "2026-12-06T19:24:22.987Z"
@@ -117,7 +117,7 @@
       "current_kills": 0,
       "current_deaths": 0,
       "current_kdr": 0,
-      "current_playtime_seconds": 1252,
+      "current_playtime_seconds": 2204,
       "elo": 1126,
       "elo_games": 2621,
       "gather_wood": 1205176,
@@ -285,7 +285,7 @@
       "current_kills": 1,
       "current_deaths": 0,
       "current_kdr": 1,
-      "current_playtime_seconds": 1013,
+      "current_playtime_seconds": 1965,
       "elo": 986,
       "elo_games": 2199,
       "gather_wood": 775004,
@@ -397,7 +397,7 @@
       "current_kills": 0,
       "current_deaths": 0,
       "current_kdr": 0,
-      "current_playtime_seconds": 179,
+      "current_playtime_seconds": 714,
       "elo": 977,
       "elo_games": 2273,
       "gather_wood": 855683,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-07T20:30:21Z"
+  "checked_at": "2026-12-07T20:45:25Z"
 }

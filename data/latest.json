@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:15:25Z",
+  "updated_at": "2026-12-08T02:30:21Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -19,21 +19,21 @@
     "longest_kill": 296.9,
     "avg_elo": 1129,
     "peak_elo": 1422,
-    "current_kills": 15,
-    "current_deaths": 13,
-    "current_kdr": 1.15,
-    "current_playtime_seconds": 67036,
-    "current_longest_kill": 39.5
+    "current_kills": 18,
+    "current_deaths": 14,
+    "current_kdr": 1.29,
+    "current_playtime_seconds": 69535,
+    "current_longest_kill": 60.9
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 66857,
+      "playtime_seconds": 69356,
       "playtime_share": 99.7,
-      "kills": 15,
+      "kills": 18,
       "active_members": 4,
-      "last_seen": "2026-12-08T02:14:51.558Z"
+      "last_seen": "2026-12-08T02:29:51.550Z"
     },
     {
       "server_id": "vainillaquad",
@@ -114,12 +114,12 @@
       "headshots": 578,
       "playtime_seconds": 3245202,
       "longest_kill": 296.9,
-      "current_kills": 6,
-      "current_deaths": 2,
+      "current_kills": 9,
+      "current_deaths": 3,
       "current_kdr": 3,
-      "current_playtime_seconds": 21809,
-      "elo": 1162,
-      "elo_games": 2629,
+      "current_playtime_seconds": 22642,
+      "elo": 1167,
+      "elo_games": 2633,
       "gather_wood": 1205176,
       "gather_stone": 1245508,
       "gather_metal": 890388,
@@ -285,7 +285,7 @@
       "current_kills": 1,
       "current_deaths": 2,
       "current_kdr": 0.5,
-      "current_playtime_seconds": 21570,
+      "current_playtime_seconds": 22403,
       "elo": 986,
       "elo_games": 2199,
       "gather_wood": 775004,
@@ -397,7 +397,7 @@
       "current_kills": 6,
       "current_deaths": 9,
       "current_kdr": 0.67,
-      "current_playtime_seconds": 20319,
+      "current_playtime_seconds": 21152,
       "elo": 1004,
       "elo_games": 2283,
       "gather_wood": 855683,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-08T02:15:25Z"
+  "checked_at": "2026-12-08T02:30:21Z"
 }

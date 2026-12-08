@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:45:15Z",
+  "updated_at": "2026-12-08T04:00:27Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -33,7 +33,7 @@
       "playtime_share": 99.8,
       "kills": 18,
       "active_members": 4,
-      "last_seen": "2026-12-08T03:33:51.412Z"
+      "last_seen": "2026-12-08T03:59:51.588Z"
     },
     {
       "server_id": "vainillaquad",
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-08T03:45:15Z"
+  "checked_at": "2026-12-08T04:00:27Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:15:16Z",
+  "updated_at": "2026-12-08T01:30:20Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -20,20 +20,20 @@
     "avg_elo": 1128,
     "peak_elo": 1422,
     "current_kills": 14,
-    "current_deaths": 11,
-    "current_kdr": 1.27,
-    "current_playtime_seconds": 56072,
+    "current_deaths": 12,
+    "current_kdr": 1.17,
+    "current_playtime_seconds": 58990,
     "current_longest_kill": 39.2
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 55893,
+      "playtime_seconds": 58811,
       "playtime_share": 99.7,
       "kills": 14,
       "active_members": 4,
-      "last_seen": "2026-12-08T01:14:51.528Z"
+      "last_seen": "2026-12-08T01:29:51.532Z"
     },
     {
       "server_id": "vainillaquad",
@@ -61,7 +61,7 @@
       "current_kills": 2,
       "current_deaths": 0,
       "current_kdr": 2,
-      "current_playtime_seconds": 3099,
+      "current_playtime_seconds": 3338,
       "elo": 1048,
       "elo_games": 2170,
       "gather_wood": 1923114,
@@ -117,7 +117,7 @@
       "current_kills": 5,
       "current_deaths": 2,
       "current_kdr": 2.5,
-      "current_playtime_seconds": 18234,
+      "current_playtime_seconds": 19127,
       "elo": 1155,
       "elo_games": 2628,
       "gather_wood": 1205176,
@@ -285,7 +285,7 @@
       "current_kills": 1,
       "current_deaths": 1,
       "current_kdr": 1,
-      "current_playtime_seconds": 17995,
+      "current_playtime_seconds": 18888,
       "elo": 986,
       "elo_games": 2199,
       "gather_wood": 775004,
@@ -395,9 +395,9 @@
       "playtime_seconds": 2577224,
       "longest_kill": 231.9,
       "current_kills": 6,
-      "current_deaths": 8,
-      "current_kdr": 0.75,
-      "current_playtime_seconds": 16744,
+      "current_deaths": 9,
+      "current_kdr": 0.67,
+      "current_playtime_seconds": 17637,
       "elo": 1004,
       "elo_games": 2283,
       "gather_wood": 855683,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-08T01:15:16Z"
+  "checked_at": "2026-12-08T01:30:20Z"
 }

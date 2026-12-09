@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T02:00:26Z",
+  "updated_at": "2026-12-09T02:15:17Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -11,29 +11,29 @@
   "stats": {
     "member_count": 17,
     "active_members": 17,
-    "kills": 16500,
+    "kills": 16501,
     "deaths": 23962,
     "kdr": 0.69,
     "headshots": 5447,
-    "playtime_seconds": 28088797,
+    "playtime_seconds": 28102107,
     "longest_kill": 296.9,
     "avg_elo": 1131,
     "peak_elo": 1422,
     "current_kills": 23,
     "current_deaths": 17,
     "current_kdr": 1.35,
-    "current_playtime_seconds": 108366,
+    "current_playtime_seconds": 109202,
     "current_longest_kill": 60.9
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 108187,
+      "playtime_seconds": 109023,
       "playtime_share": 99.8,
       "kills": 23,
       "active_members": 4,
-      "last_seen": "2026-12-09T02:00:18.468Z"
+      "last_seen": "2026-12-09T02:13:18.662Z"
     },
     {
       "server_id": "vainillaquad",
@@ -108,11 +108,11 @@
       "avatar": "https://avatars.steamstatic.com/0d678aed5076f20123251d291640846b4785bcad_full.jpg",
       "profile": "https://steamcommunity.com/profiles/76561198101067468/",
       "joined_at": "2026-10-14T01:24:30.791Z",
-      "kills": 2039,
+      "kills": 2040,
       "deaths": 3008,
       "kdr": 0.68,
       "headshots": 579,
-      "playtime_seconds": 3257186,
+      "playtime_seconds": 3263037,
       "longest_kill": 296.9,
       "current_kills": 13,
       "current_deaths": 3,
@@ -392,12 +392,12 @@
       "deaths": 3278,
       "kdr": 0.33,
       "headshots": 338,
-      "playtime_seconds": 2597131,
+      "playtime_seconds": 2604590,
       "longest_kill": 231.9,
       "current_kills": 7,
       "current_deaths": 12,
       "current_kdr": 0.58,
-      "current_playtime_seconds": 43276,
+      "current_playtime_seconds": 44112,
       "elo": 1017,
       "elo_games": 2284,
       "gather_wood": 855683,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-09T02:00:26Z"
+  "checked_at": "2026-12-09T02:15:17Z"
 }

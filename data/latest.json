@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:00:28Z",
+  "updated_at": "2026-12-09T00:15:29Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -11,29 +11,29 @@
   "stats": {
     "member_count": 17,
     "active_members": 17,
-    "kills": 16498,
+    "kills": 16500,
     "deaths": 23962,
     "kdr": 0.69,
-    "headshots": 5446,
-    "playtime_seconds": 28085756,
+    "headshots": 5447,
+    "playtime_seconds": 28088797,
     "longest_kill": 296.9,
     "avg_elo": 1131,
     "peak_elo": 1422,
     "current_kills": 22,
     "current_deaths": 17,
     "current_kdr": 1.29,
-    "current_playtime_seconds": 94938,
+    "current_playtime_seconds": 96966,
     "current_longest_kill": 60.9
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 94759,
+      "playtime_seconds": 96787,
       "playtime_share": 99.8,
       "kills": 22,
       "active_members": 4,
-      "last_seen": "2026-12-08T23:59:18.613Z"
+      "last_seen": "2026-12-09T00:15:18.602Z"
     },
     {
       "server_id": "vainillaquad",
@@ -108,16 +108,16 @@
       "avatar": "https://avatars.steamstatic.com/0d678aed5076f20123251d291640846b4785bcad_full.jpg",
       "profile": "https://steamcommunity.com/profiles/76561198101067468/",
       "joined_at": "2026-10-14T01:24:30.791Z",
-      "kills": 2037,
+      "kills": 2039,
       "deaths": 3008,
       "kdr": 0.68,
-      "headshots": 578,
-      "playtime_seconds": 3254145,
+      "headshots": 579,
+      "playtime_seconds": 3257186,
       "longest_kill": 296.9,
       "current_kills": 12,
       "current_deaths": 3,
       "current_kdr": 4,
-      "current_playtime_seconds": 29564,
+      "current_playtime_seconds": 30578,
       "elo": 1188,
       "elo_games": 2636,
       "gather_wood": 1205176,
@@ -397,7 +397,7 @@
       "current_kills": 7,
       "current_deaths": 12,
       "current_kdr": 0.58,
-      "current_playtime_seconds": 35996,
+      "current_playtime_seconds": 37010,
       "elo": 1017,
       "elo_games": 2284,
       "gather_wood": 855683,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-09T00:00:28Z"
+  "checked_at": "2026-12-09T00:15:29Z"
 }

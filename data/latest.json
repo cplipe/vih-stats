@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:00:29Z",
+  "updated_at": "2026-12-09T16:15:19Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -19,21 +19,21 @@
     "longest_kill": 296.9,
     "avg_elo": 1131,
     "peak_elo": 1422,
-    "current_kills": 24,
-    "current_deaths": 22,
+    "current_kills": 25,
+    "current_deaths": 23,
     "current_kdr": 1.09,
-    "current_playtime_seconds": 122139,
+    "current_playtime_seconds": 124051,
     "current_longest_kill": 60.9
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 121960,
+      "playtime_seconds": 123872,
       "playtime_share": 99.9,
-      "kills": 24,
+      "kills": 25,
       "active_members": 4,
-      "last_seen": "2026-12-09T15:59:39.329Z"
+      "last_seen": "2026-12-09T16:13:39.321Z"
     },
     {
       "server_id": "vainillaquad",
@@ -115,11 +115,11 @@
       "playtime_seconds": 3263037,
       "longest_kill": 296.9,
       "current_kills": 14,
-      "current_deaths": 4,
-      "current_kdr": 3.5,
-      "current_playtime_seconds": 37796,
-      "elo": 1202,
-      "elo_games": 2638,
+      "current_deaths": 5,
+      "current_kdr": 2.8,
+      "current_playtime_seconds": 38752,
+      "elo": 1184,
+      "elo_games": 2639,
       "gather_wood": 1205176,
       "gather_stone": 1245508,
       "gather_metal": 890388,
@@ -394,12 +394,12 @@
       "headshots": 338,
       "playtime_seconds": 2613480,
       "longest_kill": 231.9,
-      "current_kills": 7,
+      "current_kills": 8,
       "current_deaths": 16,
-      "current_kdr": 0.44,
-      "current_playtime_seconds": 54965,
-      "elo": 1009,
-      "elo_games": 2285,
+      "current_kdr": 0.5,
+      "current_playtime_seconds": 55921,
+      "elo": 1021,
+      "elo_games": 2286,
       "gather_wood": 855683,
       "gather_stone": 1332028,
       "gather_metal": 716924,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-09T16:00:29Z"
+  "checked_at": "2026-12-09T16:15:19Z"
 }

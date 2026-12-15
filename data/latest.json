@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:00:29Z",
+  "updated_at": "2026-12-15T23:45:18Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -43,7 +43,7 @@
       "current_deaths": 0,
       "current_kdr": 0,
       "current_playtime_seconds": 0,
-      "elo": 1048,
+      "elo": 1047,
       "elo_games": 2170,
       "gather_wood": 1923114,
       "gather_stone": 688324,
@@ -504,5 +504,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-15T23:30:21Z"
+  "checked_at": "2026-12-15T23:45:18Z"
 }

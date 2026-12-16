@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:00:32Z",
+  "updated_at": "2026-12-16T18:15:26Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -19,21 +19,21 @@
     "longest_kill": 296.9,
     "avg_elo": 1127,
     "peak_elo": 1413,
-    "current_kills": 1,
+    "current_kills": 2,
     "current_deaths": 1,
-    "current_kdr": 1,
-    "current_playtime_seconds": 1608,
+    "current_kdr": 2,
+    "current_playtime_seconds": 2562,
     "current_longest_kill": 28.2
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 1608,
+      "playtime_seconds": 2562,
       "playtime_share": 100,
-      "kills": 1,
+      "kills": 2,
       "active_members": 1,
-      "last_seen": "2026-12-16T17:59:55.171Z"
+      "last_seen": "2026-12-16T18:13:55.143Z"
     }
   ],
   "members": [
@@ -385,12 +385,12 @@
       "headshots": 339,
       "playtime_seconds": 2663210,
       "longest_kill": 231.9,
-      "current_kills": 1,
+      "current_kills": 2,
       "current_deaths": 1,
-      "current_kdr": 1,
-      "current_playtime_seconds": 1608,
-      "elo": 1040,
-      "elo_games": 2290,
+      "current_kdr": 2,
+      "current_playtime_seconds": 2562,
+      "elo": 1047,
+      "elo_games": 2291,
       "gather_wood": 855683,
       "gather_stone": 1332028,
       "gather_metal": 716924,
@@ -514,5 +514,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-16T18:00:32Z"
+  "checked_at": "2026-12-16T18:15:26Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:45:26Z",
+  "updated_at": "2026-12-17T19:00:29Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -20,20 +20,20 @@
     "avg_elo": 1127,
     "peak_elo": 1413,
     "current_kills": 0,
-    "current_deaths": 0,
+    "current_deaths": 1,
     "current_kdr": 0,
-    "current_playtime_seconds": 119,
+    "current_playtime_seconds": 953,
     "current_longest_kill": 0
   },
   "servers": [
     {
       "server_id": "solonoob",
       "server_name": "SoloNoob",
-      "playtime_seconds": 119,
+      "playtime_seconds": 953,
       "playtime_share": 100,
       "kills": 0,
       "active_members": 1,
-      "last_seen": "2026-12-17T18:45:01.188Z"
+      "last_seen": "2026-12-17T19:00:01.171Z"
     }
   ],
   "members": [
@@ -386,9 +386,9 @@
       "playtime_seconds": 2676858,
       "longest_kill": 231.9,
       "current_kills": 0,
-      "current_deaths": 0,
+      "current_deaths": 1,
       "current_kdr": 0,
-      "current_playtime_seconds": 119,
+      "current_playtime_seconds": 953,
       "elo": 1045,
       "elo_games": 2299,
       "gather_wood": 855683,
@@ -514,5 +514,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-17T18:45:26Z"
+  "checked_at": "2026-12-17T19:00:29Z"
 }

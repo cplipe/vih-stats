@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:15:21Z",
+  "updated_at": "2026-12-24T17:00:32Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -19,32 +19,13 @@
     "longest_kill": 296.9,
     "avg_elo": 1122,
     "peak_elo": 1405,
-    "current_kills": 5,
-    "current_deaths": 1,
-    "current_kdr": 5,
-    "current_playtime_seconds": 19058,
-    "current_longest_kill": 35.9
+    "current_kills": 0,
+    "current_deaths": 0,
+    "current_kdr": 0,
+    "current_playtime_seconds": 0,
+    "current_longest_kill": 0
   },
-  "servers": [
-    {
-      "server_id": "estrella",
-      "server_name": "Estrella x2",
-      "playtime_seconds": 18939,
-      "playtime_share": 99.4,
-      "kills": 2,
-      "active_members": 1,
-      "last_seen": "2026-12-24T06:52:04.882Z"
-    },
-    {
-      "server_id": "solonoob",
-      "server_name": "SoloNoob",
-      "playtime_seconds": 119,
-      "playtime_share": 0.6,
-      "kills": 3,
-      "active_members": 1,
-      "last_seen": "2026-12-22T21:35:59.932Z"
-    }
-  ],
+  "servers": [],
   "members": [
     {
       "steam_id": "76561198149639579",
@@ -338,10 +319,10 @@
       "headshots": 181,
       "playtime_seconds": 1186798,
       "longest_kill": 206.7,
-      "current_kills": 3,
-      "current_deaths": 1,
-      "current_kdr": 3,
-      "current_playtime_seconds": 119,
+      "current_kills": 0,
+      "current_deaths": 0,
+      "current_kdr": 0,
+      "current_playtime_seconds": 0,
       "elo": 1227,
       "elo_games": 898,
       "gather_wood": 1110537,
@@ -394,10 +375,10 @@
       "headshots": 345,
       "playtime_seconds": 2699604,
       "longest_kill": 231.9,
-      "current_kills": 2,
+      "current_kills": 0,
       "current_deaths": 0,
-      "current_kdr": 2,
-      "current_playtime_seconds": 18939,
+      "current_kdr": 0,
+      "current_playtime_seconds": 0,
       "elo": 1037,
       "elo_games": 2302,
       "gather_wood": 855683,
@@ -523,5 +504,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-24T16:45:24Z"
+  "checked_at": "2026-12-24T17:00:32Z"
 }

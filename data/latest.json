@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:45:22Z",
+  "updated_at": "2026-12-24T06:00:34Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -11,29 +11,29 @@
   "stats": {
     "member_count": 17,
     "active_members": 17,
-    "kills": 16519,
-    "deaths": 23987,
+    "kills": 16520,
+    "deaths": 23990,
     "kdr": 0.69,
-    "headshots": 5455,
-    "playtime_seconds": 28186232,
+    "headshots": 5456,
+    "playtime_seconds": 28205818,
     "longest_kill": 296.9,
-    "avg_elo": 1121,
+    "avg_elo": 1122,
     "peak_elo": 1405,
-    "current_kills": 3,
+    "current_kills": 4,
     "current_deaths": 1,
-    "current_kdr": 3,
-    "current_playtime_seconds": 15005,
-    "current_longest_kill": 0
+    "current_kdr": 4,
+    "current_playtime_seconds": 15838,
+    "current_longest_kill": 35.9
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 14886,
+      "playtime_seconds": 15719,
       "playtime_share": 99.2,
-      "kills": 0,
+      "kills": 1,
       "active_members": 1,
-      "last_seen": "2026-12-24T05:44:04.852Z"
+      "last_seen": "2026-12-24T06:00:04.886Z"
     },
     {
       "server_id": "solonoob",
@@ -388,18 +388,18 @@
       "avatar": "https://avatars.steamstatic.com/b587f2d81e20dbdae34334f9ce37a835e2fcc000_full.jpg",
       "profile": "https://steamcommunity.com/profiles/76561198171052931/",
       "joined_at": "2026-10-16T07:26:52.140Z",
-      "kills": 1091,
-      "deaths": 3291,
+      "kills": 1092,
+      "deaths": 3294,
       "kdr": 0.33,
-      "headshots": 343,
-      "playtime_seconds": 2676858,
+      "headshots": 344,
+      "playtime_seconds": 2696444,
       "longest_kill": 231.9,
-      "current_kills": 0,
+      "current_kills": 1,
       "current_deaths": 0,
-      "current_kdr": 0,
-      "current_playtime_seconds": 14886,
-      "elo": 1025,
-      "elo_games": 2300,
+      "current_kdr": 1,
+      "current_playtime_seconds": 15719,
+      "elo": 1034,
+      "elo_games": 2301,
       "gather_wood": 855683,
       "gather_stone": 1332028,
       "gather_metal": 716924,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-24T05:45:22Z"
+  "checked_at": "2026-12-24T06:00:34Z"
 }

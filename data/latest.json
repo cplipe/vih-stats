@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:45:22Z",
+  "updated_at": "2026-12-26T22:00:29Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -11,29 +11,29 @@
   "stats": {
     "member_count": 17,
     "active_members": 17,
-    "kills": 16522,
+    "kills": 16523,
     "deaths": 23992,
     "kdr": 0.69,
     "headshots": 5457,
-    "playtime_seconds": 28228691,
+    "playtime_seconds": 28229584,
     "longest_kill": 296.9,
-    "avg_elo": 1121,
+    "avg_elo": 1122,
     "peak_elo": 1405,
-    "current_kills": 1,
+    "current_kills": 2,
     "current_deaths": 2,
-    "current_kdr": 0.5,
-    "current_playtime_seconds": 20071,
+    "current_kdr": 1,
+    "current_playtime_seconds": 20904,
     "current_longest_kill": 0.7
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 20071,
+      "playtime_seconds": 20904,
       "playtime_share": 100,
-      "kills": 1,
+      "kills": 2,
       "active_members": 1,
-      "last_seen": "2026-12-26T21:44:51.441Z"
+      "last_seen": "2026-12-26T21:58:51.863Z"
     }
   ],
   "members": [
@@ -379,18 +379,18 @@
       "avatar": "https://avatars.steamstatic.com/b587f2d81e20dbdae34334f9ce37a835e2fcc000_full.jpg",
       "profile": "https://steamcommunity.com/profiles/76561198171052931/",
       "joined_at": "2026-10-16T07:26:52.140Z",
-      "kills": 1094,
+      "kills": 1095,
       "deaths": 3296,
       "kdr": 0.33,
       "headshots": 345,
-      "playtime_seconds": 2719317,
+      "playtime_seconds": 2720210,
       "longest_kill": 231.9,
-      "current_kills": 1,
+      "current_kills": 2,
       "current_deaths": 2,
-      "current_kdr": 0.5,
-      "current_playtime_seconds": 20071,
-      "elo": 1029,
-      "elo_games": 2304,
+      "current_kdr": 1,
+      "current_playtime_seconds": 20904,
+      "elo": 1047,
+      "elo_games": 2305,
       "gather_wood": 855683,
       "gather_stone": 1332028,
       "gather_metal": 716924,
@@ -514,5 +514,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-26T21:45:22Z"
+  "checked_at": "2026-12-26T22:00:29Z"
 }

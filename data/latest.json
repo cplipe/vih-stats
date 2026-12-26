@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:00:41Z",
+  "updated_at": "2026-12-26T20:00:32Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -12,10 +12,10 @@
     "member_count": 17,
     "active_members": 17,
     "kills": 16522,
-    "deaths": 23991,
+    "deaths": 23992,
     "kdr": 0.69,
     "headshots": 5457,
-    "playtime_seconds": 28224698,
+    "playtime_seconds": 28228691,
     "longest_kill": 296.9,
     "avg_elo": 1121,
     "peak_elo": 1405,
@@ -380,10 +380,10 @@
       "profile": "https://steamcommunity.com/profiles/76561198171052931/",
       "joined_at": "2026-10-16T07:26:52.140Z",
       "kills": 1094,
-      "deaths": 3295,
+      "deaths": 3296,
       "kdr": 0.33,
       "headshots": 345,
-      "playtime_seconds": 2715324,
+      "playtime_seconds": 2719317,
       "longest_kill": 231.9,
       "current_kills": 1,
       "current_deaths": 2,
@@ -514,5 +514,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-26T19:45:20Z"
+  "checked_at": "2026-12-26T20:00:32Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:00:31Z",
+  "updated_at": "2026-12-28T06:15:21Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -11,29 +11,29 @@
   "stats": {
     "member_count": 17,
     "active_members": 17,
-    "kills": 16525,
+    "kills": 16526,
     "deaths": 23997,
     "kdr": 0.69,
     "headshots": 5458,
-    "playtime_seconds": 28247502,
+    "playtime_seconds": 28253095,
     "longest_kill": 296.9,
     "avg_elo": 1121,
     "peak_elo": 1405,
-    "current_kills": 4,
+    "current_kills": 5,
     "current_deaths": 10,
-    "current_kdr": 0.4,
-    "current_playtime_seconds": 44116,
+    "current_kdr": 0.5,
+    "current_playtime_seconds": 44949,
     "current_longest_kill": 4.2
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 44116,
+      "playtime_seconds": 44949,
       "playtime_share": 100,
-      "kills": 4,
+      "kills": 5,
       "active_members": 2,
-      "last_seen": "2026-12-28T05:59:50.699Z"
+      "last_seen": "2026-12-28T06:13:50.307Z"
     }
   ],
   "members": [
@@ -379,18 +379,18 @@
       "avatar": "https://avatars.steamstatic.com/b587f2d81e20dbdae34334f9ce37a835e2fcc000_full.jpg",
       "profile": "https://steamcommunity.com/profiles/76561198171052931/",
       "joined_at": "2026-10-16T07:26:52.140Z",
-      "kills": 1097,
+      "kills": 1098,
       "deaths": 3301,
       "kdr": 0.33,
       "headshots": 346,
-      "playtime_seconds": 2738128,
+      "playtime_seconds": 2743721,
       "longest_kill": 231.9,
-      "current_kills": 4,
+      "current_kills": 5,
       "current_deaths": 7,
-      "current_kdr": 0.57,
-      "current_playtime_seconds": 43343,
-      "elo": 1067,
-      "elo_games": 2307,
+      "current_kdr": 0.71,
+      "current_playtime_seconds": 44176,
+      "elo": 1074,
+      "elo_games": 2308,
       "gather_wood": 855683,
       "gather_stone": 1332028,
       "gather_metal": 716924,
@@ -514,5 +514,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-28T06:00:31Z"
+  "checked_at": "2026-12-28T06:15:21Z"
 }

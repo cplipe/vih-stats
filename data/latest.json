@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:15:26Z",
+  "updated_at": "2026-12-29T20:30:28Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -11,29 +11,29 @@
   "stats": {
     "member_count": 17,
     "active_members": 17,
-    "kills": 16529,
-    "deaths": 23997,
+    "kills": 16530,
+    "deaths": 24009,
     "kdr": 0.69,
     "headshots": 5459,
-    "playtime_seconds": 28255535,
+    "playtime_seconds": 28311321,
     "longest_kill": 296.9,
     "avg_elo": 1122,
     "peak_elo": 1397,
-    "current_kills": 0,
+    "current_kills": 1,
     "current_deaths": 12,
-    "current_kdr": 0,
-    "current_playtime_seconds": 55008,
+    "current_kdr": 0.08,
+    "current_playtime_seconds": 55845,
     "current_longest_kill": 0
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 55008,
+      "playtime_seconds": 55845,
       "playtime_share": 100,
-      "kills": 0,
+      "kills": 1,
       "active_members": 1,
-      "last_seen": "2026-12-29T20:14:45.367Z"
+      "last_seen": "2026-12-29T20:29:45.371Z"
     }
   ],
   "members": [
@@ -379,18 +379,18 @@
       "avatar": "https://avatars.steamstatic.com/b587f2d81e20dbdae34334f9ce37a835e2fcc000_full.jpg",
       "profile": "https://steamcommunity.com/profiles/76561198171052931/",
       "joined_at": "2026-10-16T07:26:52.140Z",
-      "kills": 1101,
-      "deaths": 3301,
+      "kills": 1102,
+      "deaths": 3313,
       "kdr": 0.33,
       "headshots": 347,
-      "playtime_seconds": 2746161,
+      "playtime_seconds": 2801947,
       "longest_kill": 231.9,
-      "current_kills": 0,
+      "current_kills": 1,
       "current_deaths": 12,
-      "current_kdr": 0,
-      "current_playtime_seconds": 55008,
-      "elo": 1118,
-      "elo_games": 2311,
+      "current_kdr": 0.08,
+      "current_playtime_seconds": 55845,
+      "elo": 1123,
+      "elo_games": 2312,
       "gather_wood": 855683,
       "gather_stone": 1332028,
       "gather_metal": 716924,
@@ -514,5 +514,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-29T20:15:26Z"
+  "checked_at": "2026-12-29T20:30:28Z"
 }

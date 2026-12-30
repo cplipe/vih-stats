@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:30:28Z",
+  "updated_at": "2026-12-30T20:45:23Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -12,34 +12,34 @@
     "member_count": 17,
     "active_members": 17,
     "kills": 16532,
-    "deaths": 24009,
+    "deaths": 24010,
     "kdr": 0.69,
     "headshots": 5459,
-    "playtime_seconds": 28315848,
+    "playtime_seconds": 28319538,
     "longest_kill": 296.9,
     "avg_elo": 1123,
     "peak_elo": 1397,
     "current_kills": 3,
     "current_deaths": 16,
     "current_kdr": 0.19,
-    "current_playtime_seconds": 64482,
+    "current_playtime_seconds": 65312,
     "current_longest_kill": 0
   },
   "servers": [
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 63470,
-      "playtime_share": 98.4,
+      "playtime_seconds": 64300,
+      "playtime_share": 98.5,
       "kills": 3,
       "active_members": 1,
-      "last_seen": "2026-12-30T20:29:59.208Z"
+      "last_seen": "2026-12-30T20:44:59.069Z"
     },
     {
       "server_id": "sudamerica",
       "server_name": "Sudamerica",
       "playtime_seconds": 1012,
-      "playtime_share": 1.6,
+      "playtime_share": 1.5,
       "kills": 0,
       "active_members": 1,
       "last_seen": "2026-12-30T04:27:44.117Z"
@@ -389,15 +389,15 @@
       "profile": "https://steamcommunity.com/profiles/76561198171052931/",
       "joined_at": "2026-10-16T07:26:52.140Z",
       "kills": 1104,
-      "deaths": 3313,
+      "deaths": 3314,
       "kdr": 0.33,
       "headshots": 347,
-      "playtime_seconds": 2806474,
+      "playtime_seconds": 2810164,
       "longest_kill": 231.9,
       "current_kills": 3,
       "current_deaths": 13,
       "current_kdr": 0.23,
-      "current_playtime_seconds": 63470,
+      "current_playtime_seconds": 64300,
       "elo": 1139,
       "elo_games": 2314,
       "gather_wood": 855683,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-30T20:30:28Z"
+  "checked_at": "2026-12-30T20:45:23Z"
 }

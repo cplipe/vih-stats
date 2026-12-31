@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:15:23Z",
+  "updated_at": "2026-12-31T18:30:38Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -22,18 +22,18 @@
     "current_kills": 0,
     "current_deaths": 0,
     "current_kdr": 0,
-    "current_playtime_seconds": 0,
+    "current_playtime_seconds": 718,
     "current_longest_kill": 0
   },
   "servers": [
     {
       "server_id": "sudamerica",
       "server_name": "Sudamerica",
-      "playtime_seconds": 0,
-      "playtime_share": 0,
+      "playtime_seconds": 718,
+      "playtime_share": 100,
       "kills": 0,
       "active_members": 1,
-      "last_seen": "2026-12-31T18:14:26.450Z"
+      "last_seen": "2026-12-31T18:30:26.427Z"
     }
   ],
   "members": [
@@ -444,17 +444,17 @@
       "current_kills": 0,
       "current_deaths": 0,
       "current_kdr": 0,
-      "current_playtime_seconds": 0,
+      "current_playtime_seconds": 718,
       "elo": 1250,
       "elo_games": 1030,
-      "gather_wood": 107501,
-      "gather_stone": 50831,
+      "gather_wood": 108277,
+      "gather_stone": 51963,
       "gather_metal": 44523,
       "gather_sulfur": 12280,
       "gather_hqm": 156,
-      "gather_total": 215291,
-      "farming_hemp": 11807,
-      "farming_total": 13786,
+      "gather_total": 217199,
+      "farming_hemp": 12247,
+      "farming_total": 14233,
       "berries_total": 1458
     },
     {
@@ -514,5 +514,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-31T18:15:23Z"
+  "checked_at": "2026-12-31T18:30:38Z"
 }

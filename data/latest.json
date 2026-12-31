@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:00:35Z",
+  "updated_at": "2026-12-31T17:15:35Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -20,22 +20,12 @@
     "avg_elo": 1123,
     "peak_elo": 1397,
     "current_kills": 0,
-    "current_deaths": 3,
+    "current_deaths": 0,
     "current_kdr": 0,
-    "current_playtime_seconds": 1012,
+    "current_playtime_seconds": 0,
     "current_longest_kill": 0
   },
-  "servers": [
-    {
-      "server_id": "sudamerica",
-      "server_name": "Sudamerica",
-      "playtime_seconds": 1012,
-      "playtime_share": 100,
-      "kills": 0,
-      "active_members": 1,
-      "last_seen": "2026-12-30T04:27:44.117Z"
-    }
-  ],
+  "servers": [],
   "members": [
     {
       "steam_id": "76561198149639579",
@@ -274,9 +264,9 @@
       "playtime_seconds": 3172005,
       "longest_kill": 296.9,
       "current_kills": 0,
-      "current_deaths": 3,
+      "current_deaths": 0,
       "current_kdr": 0,
-      "current_playtime_seconds": 1012,
+      "current_playtime_seconds": 0,
       "elo": 986,
       "elo_games": 2199,
       "gather_wood": 775052,
@@ -514,5 +504,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2026-12-31T17:00:35Z"
+  "checked_at": "2026-12-31T17:15:35Z"
 }

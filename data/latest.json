@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:00:27Z",
+  "updated_at": "2027-01-01T23:15:17Z",
   "clan": {
     "id": 212,
     "slug": "vih",
@@ -22,7 +22,7 @@
     "current_kills": 1,
     "current_deaths": 7,
     "current_kdr": 0.14,
-    "current_playtime_seconds": 9293,
+    "current_playtime_seconds": 10067,
     "current_longest_kill": 10.4
   },
   "servers": [
@@ -30,7 +30,7 @@
       "server_id": "sudamerica",
       "server_name": "Sudamerica",
       "playtime_seconds": 6912,
-      "playtime_share": 74.4,
+      "playtime_share": 68.7,
       "kills": 1,
       "active_members": 2,
       "last_seen": "2026-12-31T19:45:26.437Z"
@@ -38,11 +38,11 @@
     {
       "server_id": "estrella",
       "server_name": "Estrella x2",
-      "playtime_seconds": 2381,
-      "playtime_share": 25.6,
+      "playtime_seconds": 3155,
+      "playtime_share": 31.3,
       "kills": 0,
       "active_members": 1,
-      "last_seen": "2027-01-01T23:00:12.131Z"
+      "last_seen": "2027-01-01T23:10:12.137Z"
     }
   ],
   "members": [
@@ -397,7 +397,7 @@
       "current_kills": 0,
       "current_deaths": 0,
       "current_kdr": 0,
-      "current_playtime_seconds": 2381,
+      "current_playtime_seconds": 3155,
       "elo": 1169,
       "elo_games": 2318,
       "gather_wood": 855683,
@@ -523,5 +523,5 @@
       "berries_total": 1906
     }
   ],
-  "checked_at": "2027-01-01T23:00:27Z"
+  "checked_at": "2027-01-01T23:15:17Z"
 }
